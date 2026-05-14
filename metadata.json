@@ -1,0 +1,8 @@
+{
+  "name": "پلتفرم فروش کشاورزان",
+  "description": "پلتفرم فروش مستقیم محصولات کشاورزی با ساختار قیمت‌گذاری خودکار و پنل اختصاصی کشاورز",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
